@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}@media(max-width:480px){nav ul{width:100%;flex-wrap:nowrap;justify-content:space-between;gap:8px;font-size:.9rem;padding-left:0}}
+.gallery figure.vid{aspect-ratio:9/16;border-radius:14px;background:#000}.gallery figure.vid video{width:100%;height:100%;object-fit:contain;display:block}
+</style>
+<title>Biral Makeover</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Website for Biral Makeover, a beauty salon, in nude and rose-brown tones. Visitors browse hair, bridal makeup, skin and nail services, pick the ones they want and prepare an appointment request message.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Jost:wght@300;400;500&display=swap">
+<style>
+/* Layout: arched-mirror hero, shade band, service menu that feeds the booking form */
+:root{--porcelain:#f8efe8;--nude:#ead3c4;--blush:#d3a693;--rose:#8c3b4a;--cocoa:#3b1822;--white:#fffaf7;
+--gold:#a97a3c;--display:'Bodoni Moda',Didot,Georgia,serif;--body:'Jost','Century Gothic',system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{background:var(--porcelain);color:var(--cocoa);font:300 17px/1.65 var(--body)}
+.wrap{max-width:1120px;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h2{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:12px}
+a{color:inherit;text-decoration:none}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--porcelain);border-bottom:1px solid var(--nude)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--porcelain);z-index:12}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:14px}
+.logo{font:italic 400 1.5rem var(--display)}
+nav ul{display:flex;flex-wrap:wrap;gap:8px 22px;list-style:none;margin:0;padding:0;font-size:.95rem}
+nav ul a:hover{color:var(--rose)}
+.btn{display:inline-block;font:500 1rem var(--body);padding:13px 28px;border-radius:99px;border:1px solid var(--cocoa);background:var(--cocoa);color:var(--white);cursor:pointer;transition:background .25s,transform .25s}
+.btn:hover{background:var(--rose);transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:var(--cocoa)}.btn.ghost:hover{color:var(--white);background:var(--rose)}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding-block:64px}
+h1{font-size:clamp(3rem,8.5vw,6.4rem)}h1 em{display:block;color:var(--rose)}
+.hero p{max-width:44ch;font-size:1.15rem}
+.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.mirror{justify-self:center;width:min(100%,400px);aspect-ratio:4/5.2;border-radius:999px 999px 18px 18px;border:10px solid var(--white);box-shadow:0 30px 60px -30px #3d262088;background:linear-gradient(160deg,var(--nude),var(--blush));overflow:hidden;position:relative}
+.mirror svg,.mirror img{width:100%;height:100%;object-fit:cover;display:block}
+.shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,#fff8 50%,transparent 60%);transform:translateX(-100%);animation:shine 2.4s .6s ease-out forwards}
+@keyframes shine{to{transform:translateX(100%)}}
+.shades{display:grid;grid-template-columns:repeat(5,1fr)}
+.shades div{padding:34px 6px 14px;text-align:center;font:italic 400 clamp(.85rem,2.4vw,1.3rem) var(--display);transition:padding .3s}
+.shades div:hover{padding-top:54px}
+section{padding-block:72px;scroll-margin-top:60px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}
+.tabs button{font:400 1rem var(--body);padding:9px 20px;border-radius:99px;border:1px solid var(--blush);background:transparent;color:var(--cocoa);cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:var(--white)}
+.menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+.item{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:20px 0;border-bottom:1px solid var(--blush)}
+.item h3{font-size:1.35rem}.item p{margin:4px 0 0;font-size:.95rem}
+.add{flex:none;min-width:84px;padding:7px 14px;border-radius:99px;border:1px solid var(--cocoa);background:transparent;color:var(--cocoa);font:400 .9rem var(--body);cursor:pointer}
+.add[aria-pressed=true]{background:var(--cocoa);color:var(--white)}
+.bridal{background:var(--cocoa);color:var(--porcelain)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:32px 0 0}
+.steps li{border:1px solid var(--blush);border-radius:999px 999px 14px 14px;padding:64px 24px 28px;text-align:center}
+.steps h3{color:var(--nude);font-size:1.6rem}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:28px}
+.gallery figure{margin:0;aspect-ratio:3/4;border-radius:999px 999px 14px 14px;display:flex;align-items:end;justify-content:center;padding:20px;text-align:center;font:italic 400 1.2rem var(--display);overflow:hidden;transition:transform .35s}
+.gallery figure:hover{transform:translateY(-8px)}
+.book{background:var(--nude)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
+form{display:grid;gap:14px;background:var(--white);padding:28px;border-radius:24px}
+label{display:grid;gap:4px;font-size:.9rem}
+input,select,textarea{font:300 1rem var(--body);color:var(--cocoa);background:var(--porcelain);border:1px solid var(--blush);border-radius:10px;padding:11px;width:100%}
+dl{margin:24px 0}dt{font:italic 400 1.15rem var(--display);color:var(--rose)}dd{margin:0 0 14px}
+footer{padding-block:36px;text-align:center}
+h1 em{background:linear-gradient(90deg,var(--rose),var(--gold),var(--rose));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;padding-bottom:.1em;animation:sheen 6s linear infinite}
+@keyframes sheen{to{background-position:200%}}
+.live{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;margin:0 0 18px;border-radius:99px;background:var(--white);border:1px solid var(--nude);font-size:.95rem!important}
+.live i{width:9px;height:9px;border-radius:50%;background:#a0473a}.live.open i{background:#3f8a5a;animation:pulse 1.6s infinite}
+@keyframes pulse{50%{box-shadow:0 0 0 7px #3f8a5a22}}
+.ticker{overflow:hidden;background:var(--cocoa);color:var(--nude);font:italic 400 1.25rem var(--display);white-space:nowrap;padding-block:14px}
+.ticker div{display:inline-block;animation:run 22s linear infinite}.ticker span{padding:0 22px}
+@keyframes run{to{transform:translateX(-50%)}}
+.gallery figure{margin:0;border:6px solid var(--white);box-shadow:0 18px 30px -22px #3d2620aa;position:relative;padding:0}
+.gallery figure img{width:100%;height:100%;object-fit:cover}
+.gallery figure span{position:absolute;inset:auto 0 16px;padding-inline:8px}
+.gallery figure:has(img) span{background:#fffaf6dd;inset:auto 12px 12px;border-radius:99px}
+.stars{display:flex;gap:4px}.stars button{font-size:2rem;line-height:1;background:none;border:0;padding:0 2px;cursor:pointer;color:var(--blush)}.stars button.on{color:var(--gold)}
+.float{position:fixed;z-index:13;right:calc(16px + env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#1f7a4d;border-color:#1f7a4d;color:#fff;box-shadow:0 10px 24px -8px #0008}
+footer{padding-bottom:96px!important}
+#slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s}
+#slides img.on{opacity:1;animation:zoom 7s ease-out forwards}
+@keyframes zoom{to{transform:scale(1.09)}}
+.film{overflow:hidden;padding-block:22px;background:var(--nude)}
+.film>div{display:flex;width:max-content;animation:run 45s linear infinite}
+.film:hover>div{animation-play-state:paused}
+.film img{width:200px;height:267px;object-fit:cover;margin-right:16px;border-radius:999px 999px 12px 12px;cursor:pointer}
+.ticker span.dot{display:inline-block;width:7px;height:7px;padding:0;border-radius:50%;background:var(--gold);vertical-align:middle}
+.gallery figure{cursor:pointer}.gallery figure img{transition:transform .6s;display:block}.gallery figure:hover img{transform:scale(1.08)}
+.soon{grid-column:1/-1;margin:0;padding:40px 20px;text-align:center;border:1px dashed var(--blush);border-radius:18px}
+.stars button{font:500 1rem var(--body);width:44px;height:44px;border-radius:50%;border:1px solid var(--blush);color:var(--cocoa)}
+.stars button.on{background:var(--rose);border-color:var(--rose);color:var(--white)}
+.rise{animation:rise .9s ease-out}@keyframes rise{from{transform:translateY(40px);opacity:.3}}
+.float{animation:pulse 2.4s infinite}
+dialog{border:0;padding:12px;border-radius:18px;background:var(--porcelain);max-width:min(94vw,640px);text-align:center}
+dialog::backdrop{background:#1d0a10dd}dialog img{display:block;max-height:76vh;margin:0 auto 12px;border-radius:10px}
+@media(max-width:760px){.hero,.cols,.menu,.steps{grid-template-columns:minmax(0,1fr)}.hero{padding-block:40px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}nav .btn{display:none}nav ul{gap:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+#gtabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px}
+#gtabs button{display:grid;justify-items:center;align-content:start;gap:6px;padding:18px 8px;border-radius:18px;background:var(--white);text-align:center;line-height:1.3}
+#gtabs button[aria-pressed=true]{background:var(--rose)}
+#gtabs svg{width:42px;height:42px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#gtabs small{opacity:.8}
+@media(max-width:760px){#gtabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+
+<header><nav class="wrap"><a class="logo" href="#top">Biral Makeover</a>
+<ul><li><a href="#services">Services</a></li><li><a href="#bridal">Bridal</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#book">Contact</a></li></ul>
+<a class="btn" href="#book">Book now</a></nav></header>
+
+<main id="top">
+<div class="wrap hero">
+<div><p class="live" id="live"><i></i><span>Monday to Saturday, 11 AM to 7 PM</span></p><h1>Glow that <em>feels like you</em></h1>
+<p>Hair, makeup, skin, nail and massage care in Vijapur for everyday polish and your biggest days.</p>
+<div class="row"><a class="btn" href="#book">Book an appointment</a><a class="btn ghost" href="#services">See services</a></div></div>
+<div class="mirror" id="slides" aria-label="Recent bridal and hair work"></div>
+</div>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<div class="film" aria-label="Recent work"><div id="film"></div></div>
+
+<section class="wrap" id="services"><h2>Our services</h2><p>Add what you like, then send one request.</p>
+<div class="tabs" id="tabs"></div><div class="menu" id="menu"></div></section>
+
+<section class="bridal" id="bridal"><div class="wrap"><h2>Your bridal journey</h2><p>Plan early so the day feels calm.</p>
+<ol class="steps"><li><h3>Consult</h3>We talk through your outfit, jewellery, skin and the look you want.</li><li><h3>Trial</h3>Try the makeup and hair, then adjust until it feels right.</li><li><h3>Wedding day</h3>Makeup, hair and draping, timed around your ceremony.</li></ol></div></section>
+
+<section class="wrap" id="gallery"><h2>Our gallery</h2><p>Open a folder to see the photos. See more on <a href="https://www.instagram.com/biral_makeover?evlk=cTIxemJmaXlkZm1i" target="_blank" rel="noopener"><u>Instagram</u></a>.</p>
+<div class="tabs" id="gtabs"></div><div class="gallery" id="pics"></div></section>
+
+<section class="wrap" id="reviews"><div class="cols"><div><h2>Tell us how it went</h2><p>Your review goes to the salon on WhatsApp.</p></div>
+<form id="rform"><div><span>Your rating, 1 to 5</span><div class="stars" id="stars"></div></div>
+<label>Your name<input id="rname" required></label>
+<label>Service you had<select id="rsvc"><option>Makeup</option><option>Hair</option><option>Skin</option><option>Nails</option><option>Massage</option></select></label>
+<label>Your review<textarea id="rtext" rows="4" required></textarea></label>
+<button class="btn" type="submit">Prepare my review</button>
+<div id="rout" hidden><a class="btn ghost" id="rwa" target="_blank" rel="noopener">Send on WhatsApp</a><p role="status">Your review is not sent yet. Tap the button, then press send in WhatsApp.</p></div></form></div></section>
+
+<section class="book" id="book"><div class="wrap cols">
+<div><h2>Book your visit</h2><p>Choose a date and we will confirm your slot.</p>
+<dl><dt>Phone and WhatsApp</dt><dd>+91 81409 41701</dd><dt>Address</dt><dd>Ved Info City, TB Road, Parsavnath Society, Vijapur, Gujarat 384570<br><a href="https://www.google.com/maps/search/?api=1&query=Ved+Info+City+TB+Road+Vijapur+384570" target="_blank" rel="noopener"><u>Open in Google Maps</u></a></dd><dt>Opening hours</dt><dd>Monday to Saturday, 11:00 AM to 7:00 PM<br>Sunday closed</dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/biral_makeover?evlk=cTIxemJmaXlkZm1i" target="_blank" rel="noopener"><u>@biral_makeover</u></a></dd></dl></div>
+<form id="form">
+<label>Your name<input id="name" required autocomplete="name"></label>
+<label>Phone<input id="tel" type="tel" required autocomplete="tel"></label>
+<label>Preferred date<input id="date" type="date" required></label>
+<label>Services<textarea id="svc" rows="3" placeholder="Pick from the menu or type here"></textarea></label>
+<button class="btn" type="submit">Prepare my request</button>
+<div id="out" hidden><label>Your message<textarea id="msg" rows="6" readonly></textarea></label>
+<div class="row" style="margin-top:12px"><a class="btn" id="wa" target="_blank" rel="noopener" hidden>Send on WhatsApp</a><button class="btn ghost" type="button" id="copy">Copy message</button></div>
+<p id="note" role="status"></p></div>
+</form></div></section>
+</main>
+<footer class="wrap"><div class="logo">Biral Makeover</div></footer>
+<dialog id="box"><img id="big" alt="Salon work, enlarged"><button type="button" class="btn" id="close">Close</button></dialog>
+<a class="btn float" href="https://wa.me/918140941701" target="_blank" rel="noopener">WhatsApp us</a>
+
+<script>
+const WHATSAPP = "918140941701";
+const S = {
+ Hair:[["Haircut and styling","A cut shaped to your face"],["Hair colour","Global colour and highlights"],["Hair spa","Deep conditioning and scalp care"],["Smoothening","Sleek, manageable hair"]],
+ Makeup:[["Bridal makeup","Full wedding-day look"],["Engagement makeup","Soft, camera-ready glam"],["Party makeup","For evenings and functions"],["Saree draping","Neat pleats that stay put"]],
+ Skin:[["Facial","Chosen for your skin type"],["Clean-up","A quick refresh"],["Waxing","Arms, legs and more"],["Threading","Brows and face"]],
+ Massage:[["Head massage","Unwind scalp and shoulders"],["Back massage","Ease tired muscles"],["Foot massage","Rest for tired feet"],["Body massage","Full relaxation"]],
+ Nails:[["Manicure","Shape, care and polish"],["Pedicure","Relaxing foot care"],["Gel polish","Long-lasting shine"],["Nail art","Simple to festive designs"]]};
+const $=id=>document.getElementById(id), picked=new Set(); let cat="Makeup",gcat="Bridal makeup",rating=0;
+const CATS=["Makeup","Hair","Skin","Nails","Massage"];
+const IMG=["images/bridal-makeup/bridal-makeup-1.jpg","images/bridal-makeup/bridal-makeup-2.jpg","images/hairstyles/hairstyles-1.jpg","images/engagement-party-makeup/engagement-party-makeup-1.jpg","images/hairstyles/hairstyles-2.jpg","images/engagement-party-makeup/engagement-party-makeup-2.jpg","images/hairstyles/hairstyles-3.jpg","images/engagement-party-makeup/engagement-party-makeup-3.jpg","images/engagement-party-makeup/engagement-party-makeup-4.jpg","images/hairstyles/hairstyles-4.jpg","images/haircuts/haircuts-1.jpg","images/haircuts/haircuts-2.jpg","images/hair-smoothening/hair-smoothening-2.jpg","images/bridal-makeup/bridal-makeup-3.jpg","images/bridal-makeup/bridal-makeup-4.jpg","images/bridal-makeup/bridal-makeup-5.jpg","images/engagement-party-makeup/engagement-party-makeup-5.jpg","images/hairstyles/hairstyles-6.jpg","images/hairstyles/hairstyles-7.jpg","images/hairstyles/hairstyles-8.jpg","images/haircuts/haircuts-3.jpg","images/haircuts/haircuts-4.jpg"];
+const FOLDERS=["Bridal makeup","Engagement and party","Hairstyles","Haircuts","Smoothening"];
+const PHOTOS={"Bridal makeup":[0,1,13,14,15],"Engagement and party":[3,5,7,8,16],"Hairstyles":[2,4,6,9,17,18,19],"Haircuts":[10,11,20,21],"Smoothening":[12]};
+const ALT=["Bridal makeup, red lehenga","Bridal look with mehndi","Curled hairstyle with pearl accessory","Makeup and curls with green saree","Braided hairstyle with pearl chains","Makeup with purple saree","Braid and curls with pearl flower","Engagement look in a beige lehenga","Beige lehenga look, seated","Curls with gold hair jewellery","Layered cut with soft curls","Layered haircut, front view","Smooth straight hair, back view","Bridal makeup, red velvet lehenga with gold jewellery","Bridal look in a red saree with gold jewellery","Bridal eye makeup with red and green jewellery","Festive makeup with a green blouse","Half-up curls with pearl clip","Long braid with pearl hair jewellery","Half-up curls with ring clips and butterflies","Shoulder-length layered cut with flicked ends","Long layered haircut with face-framing layers"];
+const ICONS={
+"Bridal makeup":"M8 36h32M9 31L6 14l11 8 7-12 7 12 11-8-3 17z",
+"Engagement and party":"M7 31a11 11 0 1 0 22 0a11 11 0 1 0-22 0M19 31a11 11 0 1 0 22 0a11 11 0 1 0-22 0M25 12l5-6 5 6-5 6z",
+"Hairstyles":"M24 18a6 6 0 1 0 0 12a6 6 0 1 0 0-12M24 18c-7-16 14-12 6 3M30 24c16-7 12 14-3 6M24 30c7 16-14 12-6-3M18 24C2 31 6 10 21 18",
+"Haircuts":"M7 14a6 6 0 1 0 12 0a6 6 0 1 0-12 0M7 34a6 6 0 1 0 12 0a6 6 0 1 0-12 0M18 18l23 18M18 30l23-18",
+"Smoothening":"M12 7c-3 12 3 22 0 34M20 7v34M28 7v34M36 7c3 12-3 22 0 34"};
+const VIDEOS={"Haircuts": ["layered-haircut"], "Smoothening": ["hair-smoothening"]};
+function gallery(){
+ $("gtabs").innerHTML=FOLDERS.map(k=>`<button type="button" aria-pressed="${k==gcat}" data-c="${k}"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="${ICONS[k]}"/></svg><span>${k}</span><small>${PHOTOS[k].length} photo${PHOTOS[k].length==1?"":"s"}${VIDEOS[k]?", "+VIDEOS[k].length+" video":""}</small></button>`).join("");
+ $("pics").innerHTML=PHOTOS[gcat].length?PHOTOS[gcat].map(i=>`<figure class="rise" tabindex="0"><img loading="lazy" src="${IMG[i]}" data-z="${i}" alt="${ALT[i]}"></figure>`).join("")+(VIDEOS[gcat]||[]).map(v=>`<figure class="vid"><video controls playsinline preload="none" poster="videos/${v}.jpg" src="videos/${v}.mp4" aria-label="${gcat} video"></video></figure>`).join(""):`<p class="soon">${gcat} photos are coming soon. See our Instagram for updates.</p>`;
+}
+function draw(){
+ $("tabs").innerHTML=CATS.map(k=>`<button type="button" aria-pressed="${k==cat}" data-c="${k}">${k}</button>`).join("");
+ $("menu").innerHTML=S[cat].map(([n,d])=>`<div class="item"><div><h3>${n}</h3><p>${d}</p></div><button type="button" class="add" data-s="${n}" aria-pressed="${picked.has(n)}">${picked.has(n)?"Added":"Add"}</button></div>`).join("");
+}
+$("tabs").onclick=e=>{const c=e.target.dataset.c;if(c){cat=c;draw()}};
+$("menu").onclick=e=>{const s=e.target.dataset.s;if(!s)return;picked.has(s)?picked.delete(s):picked.add(s);$("svc").value=[...picked].join(", ");draw()};
+$("form").onsubmit=e=>{e.preventDefault();
+ $("msg").value=`Hello Biral Makeover, I would like an appointment.\nName: ${$("name").value}\nPhone: ${$("tel").value}\nDate: ${$("date").value}\nServices: ${$("svc").value||"To be decided"}`;
+ $("out").hidden=false;$("note").textContent="Your request is not sent yet. Copy it and message the salon.";
+ if(WHATSAPP){$("wa").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent($("msg").value)}`;$("wa").hidden=false;$("note").textContent="Your request is not sent yet. Send it on WhatsApp."}};
+$("copy").onclick=()=>{const m=$("msg");navigator.clipboard.writeText(m.value).then(()=>$("note").textContent="Copied. Paste it in a message to the salon.").catch(()=>{m.select();$("note").textContent="Press and hold to copy the selected text."})};
+draw();gallery();
+const HERO=[1, 6, 0, 4, 5];
+$("slides").innerHTML=HERO.map((i,n)=>`<img src="${IMG[i]}" alt="${ALT[i]}" class="${n?"":"on"}">`).join("");
+let at=0;
+if(!matchMedia("(prefers-reduced-motion: reduce)").matches)setInterval(()=>{const a=$("slides").children;a[at].classList.remove("on");at=(at+1)%a.length;a[at].classList.add("on")},3800);
+const strip=IMG.map((u,i)=>`<img src="${u}" data-z="${i}" alt="${ALT[i]}">`).join("");
+$("film").innerHTML=strip+strip;
+function zoom(t){const im=t.matches("[data-z]")?t:t.querySelector("[data-z]");if(!im)return;$("big").src=im.src;$("box").showModal()}
+$("film").onclick=e=>zoom(e.target);$("pics").onclick=e=>zoom(e.target);
+$("pics").onkeydown=e=>{if(e.key=="Enter")zoom(e.target)};
+$("close").onclick=()=>$("box").close();$("box").onclick=e=>{if(e.target==$("box"))$("box").close()};
+const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("rise");seen.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll("section h2,.steps li,form").forEach(x=>seen.observe(x));
+$("gtabs").onclick=e=>{const c=e.target.closest("button")?.dataset.c;if(c){gcat=c;gallery()}};
+const words=["Bridal makeup","Hair styling","Glowing skin","Nail art","Relaxing massage"].map(w=>`<span>${w}</span><span class="dot"></span>`).join("");
+$("tick").innerHTML=words+words;
+function stars(){$("stars").innerHTML=[1,2,3,4,5].map(n=>`<button type="button" data-n="${n}" class="${n==rating?"on":""}" aria-label="${n} out of 5" aria-pressed="${n==rating}">${n}</button>`).join("")}
+stars();
+$("stars").onclick=e=>{const n=+e.target.dataset.n;if(n){rating=n;stars()}};
+$("rform").onsubmit=e=>{e.preventDefault();
+ const t=`Review for Biral Makeover\nRating: ${rating?rating+"/5":"not given"}\nName: ${$("rname").value}\nService: ${$("rsvc").value}\n${$("rtext").value}`;
+ $("rwa").href=`https://wa.me/${WHATSAPP}?text=${encodeURIComponent(t)}`;$("rout").hidden=false};
+function live(){
+ const d=new Date(Date.now()+330*60000),day=d.getUTCDay(),m=d.getUTCHours()*60+d.getUTCMinutes(),open=day!=0&&m>=660&&m<1140;
+ $("live").classList.toggle("open",open);
+ $("live").lastElementChild.textContent=open?"Open now until 7 PM":day!=0&&m<660?"Closed now, opens today at 11 AM":(day==6||(day==0))&&!(day==6&&m<660)?"Closed now, opens Monday at 11 AM":"Closed now, opens tomorrow at 11 AM";
+}
+live();setInterval(live,30000);
+</script>
+</body>
+</html>
